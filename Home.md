@@ -1,0 +1,15 @@
+Para el próximo día, diseñar las bases del juego.
+
+Definir los stats de los personajes. Tres tipos de personaje: infantería, arqueros y caballería.
+
+Definir parámetros para el juego, que puedan ser modificados por el jugador. Vida, defensa, daño, velocidad, etc.
+
+Poner escenografía. Los personajes pueden esconderse.
+
+Las unidades tienen una visión, solo pueden ver dentro de ella.
+
+Diseñar una IA simple, muy simple, que sea realista.
+
+Por ejemplo, si una unidad está sola y ve a cinco enemigos venir hacia ella, debería huir y esconderse.
+
+Los personajes se comunican entre ellos. Tienen varios estados (atacar, huir, agruparse).
