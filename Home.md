@@ -13,3 +13,5 @@ Diseñar una IA simple, muy simple, que sea realista.
 Por ejemplo, si una unidad está sola y ve a cinco enemigos venir hacia ella, debería huir y esconderse.
 
 Los personajes se comunican entre ellos. Tienen varios estados (atacar, huir, agruparse).
+
+Diseñar plan de trabajo y workflow.
