@@ -14,4 +14,6 @@ Por ejemplo, si una unidad está sola y ve a cinco enemigos venir hacia ella, de
 
 Los personajes se comunican entre ellos. Tienen varios estados (atacar, huir, agruparse).
 
+IMPORTANTE: Definir cómo puede intervenir el jugador humano (por ejemplo, controlando una única unidad cualquiera de su elección, rollo FIFA).
+
 Diseñar plan de trabajo y workflow.
