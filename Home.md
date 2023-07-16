@@ -1,3 +1,5 @@
+[Artificial Intelligence description](AI-algorythm)
+
 Para el próximo día, diseñar las bases del juego.
 
 Definir los stats de los personajes. Tres tipos de personaje: infantería, arqueros y caballería.
