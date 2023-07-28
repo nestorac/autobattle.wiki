@@ -19,3 +19,11 @@ Los personajes se comunican entre ellos. Tienen varios estados (atacar, huir, ag
 IMPORTANTE: Definir cómo puede intervenir el jugador humano (por ejemplo, controlando una única unidad cualquiera de su elección, rollo FIFA).
 
 Diseñar plan de trabajo y workflow.
+
+# Hoja de ruta
+## 28 julio 2023
+* Agregar un valor random a los ataques
+* Integrar las variables de los stats en el código de warrior
+* Hacer el pathfinding
+* Triplicar el warrior para definir la infantería, la caballería y los arqueros.
+* Heredar de warrior todo en las tres clases
