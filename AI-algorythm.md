@@ -1,7 +1,7 @@
 * Red team, green team
 * Line of sight
 * Three unit types: infantry, cavalry, archers
-* Stats: life
+* Stats: life, speed, strength, attack range, defense, price
 * States: idle, attack and objective, flee, hide (hiding is complicated)
 * Units are independent, but communicate with each other
 * Team orders (indicated in a bubble with an icon/text):
