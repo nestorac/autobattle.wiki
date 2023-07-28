@@ -14,4 +14,4 @@
   * More friends: attack
   * More enemies: run away, hide (hiding is complicated)
 * When one unit hits another unit, they make noise. Then, all the units that are near turn to look.
-![Scheme](https://ibb.co/yq0btFp)
+![Scheme](https://i.ibb.co/PgxfKGM/Esquema-juego-estrategia.png)
