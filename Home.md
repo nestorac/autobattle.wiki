@@ -21,6 +21,14 @@ IMPORTANTE: Definir cómo puede intervenir el jugador humano (por ejemplo, contr
 Diseñar plan de trabajo y workflow.
 
 # Hoja de ruta
+
+Aportar
+
+* Aportar a otros juegos en Godot.
+* Aportar a los plugins de Godot.
+* Aportar al foro de Godot.
+* Más adelante: aportar al Godot en sí.
+
 ## 28 julio 2023
 * Agregar un valor random a los ataques
 * Integrar las variables de los stats en el código de warrior
