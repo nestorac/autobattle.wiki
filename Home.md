@@ -33,5 +33,5 @@ Aportar
 * ~~Agregar un valor random a los ataques~~
 * ~~Integrar las variables de los stats en el código de warrior~~
 * Hacer el pathfinding
-* Triplicar el warrior para definir la infantería, la caballería y los arqueros.
+* Triplicar el warrior para definir la infantería, la caballería y los arqueros. *Queda pendiente de añadir los arqueros, puedo hacerlo yo.*
 * Heredar de warrior todo en las tres clases
