@@ -1,37 +1,42 @@
-[Artificial Intelligence description](AI-algorythm)
+[[Artificial Intelligence description](https://chatgpt.com/c/AI-algorythm)](AI-algorythm)
 
-Para el próximo día, diseñar las bases del juego.
+The objective of the game has changed. The goal is to create an addictive strategy game for Android, which implies short matches and simple graphics. It must be playable with a touchscreen or with a controller. Should the grid be hexagonal, or is it better to allow units to be positioned with complete freedom? The idea is that you choose units that cost a certain number of points, place them on the map, press Start, and the AI resolves the combat.
 
-Definir los stats de los personajes. Tres tipos de personaje: infantería, arqueros y caballería.
+For next session, design the foundations of the game.
 
-Definir parámetros para el juego, que puedan ser modificados por el jugador. Vida, defensa, daño, velocidad, etc.
+Define the character stats. Three types of characters: infantry, archers, and cavalry.
 
-Poner escenografía. Los personajes pueden esconderse.
+Define game parameters that can be modified by the player. Health, defense, damage, speed, etc.
 
-Las unidades tienen una visión, solo pueden ver dentro de ella.
+Add scenery. Characters can hide.
 
-Diseñar una IA simple, muy simple, que sea realista.
+Add terrain: mountains, lakes, rivers, forests, desert… which affect unit behavior.
 
-Por ejemplo, si una unidad está sola y ve a cinco enemigos venir hacia ella, debería huir y esconderse.
+Units have a vision range; they can only see within it.
 
-Los personajes se comunican entre ellos. Tienen varios estados (atacar, huir, agruparse).
+Design a simple, very simple AI that is realistic.
 
-IMPORTANTE: Definir cómo puede intervenir el jugador humano (por ejemplo, controlando una única unidad cualquiera de su elección, rollo FIFA).
+For example, if a unit is alone and sees five enemies approaching, it should flee and hide.
 
-Diseñar plan de trabajo y workflow.
+Characters communicate with each other. They have several states (attack, flee, regroup).
 
-# Hoja de ruta
+IMPORTANT: Define how the human player can intervene (for example, by controlling a single unit of their choice, FIFA-style).
 
-Aportar
+Design work plan and workflow.
 
-* Aportar a otros juegos en Godot.
-* Aportar a los plugins de Godot.
-* Aportar al foro de Godot.
-* Más adelante: aportar al Godot en sí.
+# Roadmap
 
-## 28 julio 2023
-* ~~Agregar un valor random a los ataques~~
-* ~~Integrar las variables de los stats en el código de warrior~~
-* Hacer el pathfinding
-* Triplicar el warrior para definir la infantería, la caballería y los arqueros. *Queda pendiente de añadir los arqueros, puedo hacerlo yo.*
-* Heredar de warrior todo en las tres clases
+Contribute
+
+* Contribute to other games in Godot.
+* Contribute to Godot plugins.
+* Contribute to the Godot forum.
+* Later on: contribute to Godot itself.
+
+## July 28, 2023
+
+* ~~Add a random value to attacks~~
+* ~~Integrate stat variables into the warrior code~~
+* Implement pathfinding
+* Triple the warrior class to define infantry, cavalry, and archers. *Adding archers is still pending; I can do it myself.*
+* Inherit everything from warrior in the three classes
